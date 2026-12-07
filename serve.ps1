@@ -28,6 +28,8 @@ try {
                 ".png"  { $response.ContentType = "image/png" }
                 ".svg"  { $response.ContentType = "image/svg+xml" }
                 ".webp" { $response.ContentType = "image/webp" }
+                ".woff2" { $response.ContentType = "font/woff2" }
+                ".pdf" { $response.ContentType = "application/pdf" }
                 default { $response.ContentType = "application/octet-stream" }
             }
             $response.ContentLength64 = $bytes.Length
