@@ -3,211 +3,287 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#f8f6f0">
-    <title>Hassaan Saeed — Mobile &amp; Web Developer</title>
-    <meta name="description" content="Hassaan Saeed is an independent developer building Android apps and websites. Explore Dynamic Notch, the Mogzen Studio storefront, and more.">
+    <meta name="theme-color" content="#0e0e14">
+    <title>Hassaan Saeed — Web &amp; Mobile App Developer</title>
+    <meta name="description" content="Portfolio of Hassaan Saeed, an independent web and mobile app developer. Explore Android apps, AI projects, and the Mogzen Studio storefront.">
     <meta name="author" content="Hassaan Saeed">
     <link rel="canonical" href="https://hassaannsaeed.github.io/portfolio/">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Hassaan Saeed — Mobile &amp; Web Developer">
-    <meta property="og:description" content="Android apps and websites by Hassaan Saeed. Explore Dynamic Notch, Mogzen Studio, and more.">
+    <meta property="og:title" content="Hassaan Saeed — Web &amp; Mobile App Developer">
+    <meta property="og:description" content="Web and mobile apps by Hassaan Saeed. See Dynamic Notch, Mogzen Studio, Finora AI, and more.">
     <meta property="og:url" content="https://hassaannsaeed.github.io/portfolio/">
     <meta property="og:image" content="https://hassaannsaeed.github.io/portfolio/assets/portfolio-cover.jpg">
-    <meta property="og:image:alt" content="Hassaan Saeed, Mobile and Web Developer">
+    <meta property="og:image:alt" content="I build web and mobile apps. Portfolio of Hassaan Saeed.">
     <meta name="twitter:card" content="summary_large_image">
     <link rel="icon" href="assets/favicon.png" type="image/png">
-    <link rel="preload" href="assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="assets/fonts/instrument-serif-italic.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/abeezee.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/abeezee-italic.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="styles.css">
     <script src="app.js" defer></script>
 </head>
 <body>
+
+    <div class="page-background" aria-hidden="true"></div>
+    <div class="grid-overlay" aria-hidden="true"></div>
+    <div class="ambient-orb orb-top" aria-hidden="true"></div>
+    <div class="ambient-orb orb-bottom" aria-hidden="true"></div>
     <a class="skip-link" href="#main-content">Skip to content</a>
-    <header class="site-header">
-        <div class="wrap header-inner">
-            <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">HS</span> Hassaan Saeed</a>
-            <nav class="desktop-nav" aria-label="Main navigation">
-                <a href="#projects">Work</a>
-                <a href="#about">About</a>
-                <a href="#contact">Contact</a>
-            </nav>
-            <a class="button button-small header-cv" href="assets/Hassaan_Saeed_CV.pdf" download>
-                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M5 16v4h14v-4"/></svg>
-                Download CV
-            </a>
-            <details class="mobile-menu">
-                <summary><span>Menu</span><span class="menu-icon" aria-hidden="true"></span></summary>
-                <nav class="mobile-nav" aria-label="Mobile navigation">
-                    <a href="#projects">Work</a>
-                    <a href="#about">About</a>
-                    <a href="#contact">Contact</a>
-                    <a href="assets/Hassaan_Saeed_CV.pdf" download>Download CV <span aria-hidden="true">↓</span></a>
+
+    <div class="site-wrapper">
+        <header class="site-header">
+            <div class="nav-container">
+                <a href="#hero" class="nav-brand">Hassaan Saeed</a>
+                <nav class="nav-menu" aria-label="Main navigation">
+                    <a class="nav-item" href="#about">About</a>
+                    <a class="nav-item" href="#contact-cta">Contact</a>
+                    <a class="nav-item" href="#projects">Projects</a>
+                    <a class="nav-item" href="#socials">Socials</a>
+                    <a class="btn-primary" href="assets/Hassaan_Saeed_CV.pdf" download><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#download"></use></svg> Download CV</a>
                 </nav>
-            </details>
-        </div>
-    </header>
-
-    <main id="main-content" tabindex="-1">
-        <section class="wrap hero" id="hero" aria-labelledby="intro-title">
-            <div class="hero-copy">
-                <p class="eyebrow hero-role"><span aria-hidden="true"></span> Independent software developer</p>
-                <h1 id="intro-title">I build apps<br><em>and websites.</em></h1>
-                <p class="hero-intro">I’m Hassaan Saeed. I build Flutter and native Android experiences at Castor Labs, and design storefronts like Mogzen Studio.</p>
-                <div class="actions hero-actions">
-                    <a class="button button-primary" href="#projects">Explore my work <span class="arrow" aria-hidden="true">↓</span></a>
-                    <a class="button" href="#contact">Get in touch <span class="arrow" aria-hidden="true">↘</span></a>
-                </div>
+                <button class="mobile-menu-btn" type="button" aria-label="Open menu" data-open-dialog="mobile-drawer" hidden><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#bars"></use></svg></button>
             </div>
-            <figure class="portrait">
+        </header>
+
+        <main class="bento-main-grid" id="main-content" tabindex="-1">
+            <section class="bento-card hero-card" id="hero" aria-labelledby="hero-title" tabindex="-1">
+                <div class="bento-card-hover-glow"></div>
+                <svg class="hero-bg-watermark" viewBox="0 0 200 200" fill="none" aria-hidden="true">
+                    <circle cx="100" cy="100" r="90" stroke="currentColor" stroke-width="1.5" stroke-dasharray="8 6"/>
+                    <polygon points="100,20 175,150 25,150" stroke="currentColor" stroke-width="1.5"/>
+                    <circle cx="100" cy="100" r="45" stroke="currentColor" stroke-width="1.2"/>
+                </svg>
+                <div class="hero-top">
+                    <p class="hero-status-bar"><span class="beacon-dot" aria-hidden="true"></span> Web &amp; Mobile App Developer</p>
+                    <a class="latest-commit" id="latest-commit" href="https://github.com/hassaannsaeed/portfolio/commits/main/" target="_blank" rel="noopener noreferrer">
+                        <span class="latest-commit-label"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#github"></use></svg> Portfolio last updated</span>
+                        <span class="latest-commit-title" id="latest-commit-title">View changes on GitHub</span>
+                        <span class="latest-commit-meta"><span class="latest-commit-repo">portfolio</span><span id="latest-commit-dot" aria-hidden="true" hidden>·</span><time id="latest-commit-time" hidden></time></span>
+                    </a>
+                </div>
+                <h1 class="hero-typography" id="hero-title">
+                    <span class="hero-line-1">I build</span>
+                    <span class="hero-line-2">web and</span>
+                    <span class="hero-line-3">mobile apps.</span>
+                </h1>
+            </section>
+
+            <div class="bento-card profile-card">
                 <img src="assets/hassaan-portrait.webp" width="800" height="1000" alt="Portrait of Hassaan Saeed" fetchpriority="high">
-                <figcaption><span>Hassaan Saeed</span><span>Based in Pakistan</span></figcaption>
-            </figure>
-        </section>
-
-        <section class="wrap work" id="projects" aria-labelledby="work-title" tabindex="-1">
-            <div class="section-heading">
-                <h2 id="work-title">Selected work</h2>
-            </div>
-            <div class="featured-grid">
-                <article class="feature-card" id="dynamic-notch">
-                    <div class="project-art notch-art" role="img" aria-label="Dynamic Notch’s playback overlay alongside its event collection on Android">
-                        <img class="phone phone-media" src="assets/notch-media.webp" width="630" height="1400" alt="">
-                        <img class="phone phone-events" src="assets/notch-events.webp" width="630" height="1400" alt="">
-                    </div>
-                    <div class="feature-content">
-                        <p class="eyebrow">Android app</p>
-                        <h3>Dynamic Notch</h3>
-                        <p>An interactive overlay around your phone’s front camera for playback controls, calls, timers, and other activity.</p>
-                        <ul class="chips" aria-label="Technologies">
-                            <li>Flutter</li>
-                            <li>Kotlin</li>
-                            <li>Android SDK</li>
-                        </ul>
-                        <div class="feature-links">
-                            <a class="work-link" href="projects/dynamic-notch.html" aria-label="Dynamic Notch case study">Case study <span class="arrow" aria-hidden="true">→</span></a>
-                            <a href="https://play.google.com/store/apps/details?id=com.castorlabs.dynamicnotch&amp;hl=en" aria-label="Dynamic Notch on Google Play">Google Play <span class="arrow" aria-hidden="true">↗</span></a>
-                        </div>
-                    </div>
-                </article>
-                <article class="feature-card" id="mogzen-studio">
-                    <div class="project-art mogzen-art">
-                        <div class="browser-frame">
-                            <div class="browser-bar" aria-hidden="true"><span></span><span></span><span></span></div>
-                            <img src="assets/mogzen-home.webp" width="1440" height="880" alt="The Mogzen Studio homepage featuring a grooved wooden pen jar">
-                        </div>
-                    </div>
-                    <div class="feature-content">
-                        <p class="eyebrow">E-commerce website</p>
-                        <h3>Mogzen Studio</h3>
-                        <p>A product-led storefront for wooden homeware in Pakistan, from browsing the collection to cash-on-delivery checkout.</p>
-                        <ul class="chips" aria-label="Technologies">
-                            <li>Next.js</li>
-                            <li>React</li>
-                            <li>E-commerce</li>
-                        </ul>
-                        <div class="feature-links">
-                            <a class="work-link" href="projects/mogzen-studio.html" aria-label="Mogzen Studio case study">Case study <span class="arrow" aria-hidden="true">→</span></a>
-                            <a href="https://mogzenstudio.com/" aria-label="Visit website for Mogzen Studio">Visit website <span class="arrow" aria-hidden="true">↗</span></a>
-                        </div>
-                    </div>
-                </article>
             </div>
 
-            <h3 class="more-heading">More Android projects</h3>
-            <div class="more-grid">
-                <article class="compact-card">
-                    <img src="assets/finora_preview.webp" width="560" height="350" alt="Finora AI expense dashboard" loading="lazy">
-                    <div>
-                        <h4>Finora AI</h4>
-                        <p>Expense tracking and a conversational AI finance coach.</p>
-                        <a class="text-link" href="https://play.google.com/store/apps/details?id=com.castorlabs.finora" aria-label="Finora AI on Google Play">Google Play <span class="arrow" aria-hidden="true">↗</span></a>
-                    </div>
-                </article>
-                <article class="compact-card">
-                    <img src="assets/smartdukaan_preview.webp" width="560" height="350" alt="Smart Dukaan retail dashboard" loading="lazy">
-                    <div>
-                        <h4>Smart Dukaan</h4>
-                        <p>Point of sale and khata for small retailers, with barcode scanning and AI-assisted OCR.</p>
-                        <a class="text-link" href="https://play.google.com/store/apps/details?id=com.castorlabs.smartdukaan&amp;hl=en" aria-label="Smart Dukaan on Google Play">Google Play <span class="arrow" aria-hidden="true">↗</span></a>
-                    </div>
-                </article>
-                <article class="compact-card">
-                    <img src="assets/offbeat_preview.webp" width="560" height="350" alt="Offbeat digital wellbeing dashboard" loading="lazy">
-                    <div>
-                        <h4>Offbeat</h4>
-                        <p>Digital wellbeing app with focus coaching and a score based on phone habits.</p>
-                        <a class="text-link" href="https://play.google.com/store/apps/details?id=com.castorlabs.offbeat&amp;hl=en" aria-label="Offbeat on Google Play">Google Play <span class="arrow" aria-hidden="true">↗</span></a>
-                    </div>
-                </article>
-                <article class="compact-card">
-                    <img src="assets/promptguard_wide.webp" width="560" height="350" alt="PromptGuard security dashboard" loading="lazy">
-                    <div>
-                        <h4>PromptGuard</h4>
-                        <p>AI security project for detecting prompt injection and evaluating prompts.</p>
-                        <a class="text-link" href="assets/promptguard_preview.jpg" aria-label="View preview of PromptGuard">View preview <span class="arrow" aria-hidden="true">↗</span></a>
-                    </div>
-                </article>
-            </div>
-        </section>
-
-        <section class="wrap about" id="about" aria-labelledby="about-title" tabindex="-1">
-            <div class="about-copy">
-                <h2 id="about-title">About me</h2>
-                <p>I’m an independent developer with a background in computer science at NUML. At Castor Labs, I build Android products that help people manage money, run small shops, or get a little more out of the phone they already use.</p>
-                <p>I work across interface design, platform integrations, and release. My recent work ranges from native Android services in Dynamic Notch to the shopping experience for Mogzen Studio.</p>
-            </div>
-            <dl class="toolkit">
-                <div><dt>Mobile</dt><dd>Flutter, Dart, Kotlin, Android SDK</dd></div>
-                <div><dt>Web</dt><dd>Next.js, React, HTML, CSS, JavaScript</dd></div>
-                <div><dt>AI &amp; services</dt><dd>Gemini API, Firebase, Google Play Billing</dd></div>
-            </dl>
-        </section>
-
-        <section class="contact" id="contact" aria-labelledby="contact-title" tabindex="-1">
-            <div class="wrap contact-inner" id="contact-cta">
-                <div class="contact-copy">
-                    <p class="eyebrow">Contact</p>
-                    <h2 id="contact-title">Let’s work <em>together.</em></h2>
-                    <p>Have an app idea, a website project, or a role in mind? I’d like to hear from you.</p>
-                    <div class="contact-address">
-                        <a id="email-address" href="mailto:hassaannsaeed@gmail.com">hassaannsaeed@gmail.com</a>
-                        <button class="copy-button" type="button" data-copy-from="email-address" aria-label="Copy email address" hidden>
-                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 5V4H6a2 2 0 0 0-2 2v10h1"/></svg>
-                            Copy
-                        </button>
-                    </div>
-                    <div class="contact-address">
-                        <a class="phone-link" id="phone-address" href="tel:+923150611166">+92&nbsp;315&nbsp;0611166</a>
-                        <button class="copy-button" type="button" data-copy-from="phone-address" aria-label="Copy phone number" hidden>
-                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 5V4H6a2 2 0 0 0-2 2v10h1"/></svg>
-                            Copy
-                        </button>
-                    </div>
-                    <p class="status-message" id="copy-status" role="status"></p>
+            <section class="bento-card about-card" id="about" aria-labelledby="about-title" tabindex="-1">
+                <div class="bento-card-hover-glow"></div>
+                <h2 class="visually-hidden" id="about-title">About me</h2>
+                <div class="rotating-text-container" aria-hidden="true">
+                    <svg class="rotating-text-svg" viewBox="0 0 200 200">
+                        <defs><path id="circle-path" d="M100 100m-72 0a72 72 0 1 1 144 0a72 72 0 1 1-144 0"/></defs>
+                        <text class="rotating-text-content">
+                            <textPath href="#circle-path" textLength="448" lengthAdjust="spacing">DART ✦ PYTHON ✦ JAVA ✦ KOTLIN ✦ </textPath>
+                        </text>
+                    </svg>
                 </div>
-                <form class="contact-form" id="contact-form" aria-labelledby="message-title" hidden>
-                    <h3 id="message-title">Write a message</h3>
-                    <div class="form-row">
-                        <label>Name <input name="name" type="text" autocomplete="name" required maxlength="100"></label>
-                        <label>Email <input name="email" type="email" autocomplete="email" required maxlength="254"></label>
-                    </div>
-                    <label>Message <textarea name="message" rows="3" required maxlength="1600"></textarea></label>
-                    <button class="button" type="submit">Open email draft <span class="arrow" aria-hidden="true">↗</span></button>
-                </form>
-            </div>
-        </section>
-    </main>
+                <p class="broken-text-bio">
+                    <span class="bt bt-sm">Hi, I’m</span>
+                    <span class="bt bt-xl">Hassaan.</span>
+                    <span class="bt bt-md">I build</span>
+                    <span class="bt bt-it bt-tilt">mobile apps</span>
+                    <span class="bt bt-sm">and</span>
+                    <span class="bt bt-lg">websites.</span>
+                </p>
+                <section class="languages" id="languages" aria-labelledby="languages-title">
+                    <h3 id="languages-title">Languages</h3>
+                    <ul>
+                        <li>Dart</li>
+                        <li>Kotlin</li>
+                        <li>Java</li>
+                        <li>JavaScript</li>
+                        <li>TypeScript</li>
+                        <li>Python</li>
+                        <li>C++</li>
+                        <li>C#</li>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                    </ul>
+                </section>
+                <p class="about-tools">Flutter · Android SDK · Next.js · React · Firebase · Gemini API · Google Play Billing</p>
+                <div class="about-footer">
+                    <span>BS Computer Science (NUML)</span>
+                    <span class="about-footer-tag">✦ Open to Work</span>
+                </div>
+            </section>
 
-    <footer class="site-footer">
-        <div class="wrap footer-inner">
-            <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">HS</span> Hassaan Saeed</a>
-            <nav class="footer-links" id="socials" aria-label="Social profiles" tabindex="-1">
-                <a href="https://github.com/hassaannsaeed">GitHub <span class="arrow" aria-hidden="true">↗</span></a>
-                <a href="https://www.linkedin.com/in/hassaan-saeed-111047350/">LinkedIn <span class="arrow" aria-hidden="true">↗</span></a>
-                <a href="https://www.instagram.com/____hassaann____/">Instagram <span class="arrow" aria-hidden="true">↗</span></a>
+            <a class="contact-cta-card" id="contact-cta" href="mailto:hassaannsaeed@gmail.com" data-open-dialog="contact-modal">
+                <span class="contact-anchor" id="contact" aria-hidden="true"></span>
+                <canvas class="bubble-canvas" id="bubble-canvas" aria-hidden="true"></canvas>
+                <div class="contact-top-row">
+                    <p class="contact-prompt">Have an app idea or<br>opportunity?</p>
+                    <svg class="contact-arrow" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 38l28-28M14 10h24v24"/></svg>
+                </div>
+                <h2 class="contact-big-title">Contact me</h2>
+            </a>
+
+            <section class="bento-card projects-card" id="projects" aria-labelledby="projects-title" tabindex="-1">
+                <div class="bento-card-hover-glow"></div>
+                <h2 class="visually-hidden" id="projects-title">Projects</h2>
+                <div class="projects-list">
+                    <article class="project-item" id="finora" aria-labelledby="finora-title">
+                        <details class="project-details" name="portfolio-projects" open>
+                            <summary class="project-summary">
+                                <span class="project-title" id="finora-title">Finora AI</span>
+                                <span class="project-meta"><span class="project-desc">AI expense tracker and conversational assistant</span><span class="pill">Google Play</span></span>
+                            </summary>
+                            <div class="project-preview-wrap">
+                                <a class="project-preview" href="https://play.google.com/store/apps/details?id=com.castorlabs.finora" target="_blank" rel="noopener noreferrer" aria-label="Finora AI on Google Play">
+                                    <img src="assets/finora_preview.webp" width="560" height="350" alt="Finora AI’s expense dashboard">
+                                </a>
+                            </div>
+                        </details>
+                        <a class="project-arrow" href="https://play.google.com/store/apps/details?id=com.castorlabs.finora" target="_blank" rel="noopener noreferrer" aria-label="Finora AI on Google Play"><svg class="project-arrow-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 38l28-28M14 10h24v24"/></svg></a>
+                    </article>
+                    <article class="project-item" id="smartdukaan" aria-labelledby="smartdukaan-title">
+                        <details class="project-details" name="portfolio-projects">
+                            <summary class="project-summary">
+                                <span class="project-title" id="smartdukaan-title">Smart Dukaan</span>
+                                <span class="project-meta"><span class="project-desc">Retail POS and khata with barcode scanning and AI OCR</span><span class="pill">Google Play</span></span>
+                            </summary>
+                            <div class="project-preview-wrap">
+                                <a class="project-preview" href="https://play.google.com/store/apps/details?id=com.castorlabs.smartdukaan&amp;hl=en" target="_blank" rel="noopener noreferrer" aria-label="Smart Dukaan on Google Play">
+                                    <img src="assets/smartdukaan_preview.webp" width="560" height="350" alt="Smart Dukaan’s retail dashboard" loading="lazy">
+                                </a>
+                            </div>
+                        </details>
+                        <a class="project-arrow" href="https://play.google.com/store/apps/details?id=com.castorlabs.smartdukaan&amp;hl=en" target="_blank" rel="noopener noreferrer" aria-label="Smart Dukaan on Google Play"><svg class="project-arrow-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 38l28-28M14 10h24v24"/></svg></a>
+                    </article>
+                    <article class="project-item" id="offbeat" aria-labelledby="offbeat-title">
+                        <details class="project-details" name="portfolio-projects">
+                            <summary class="project-summary">
+                                <span class="project-title" id="offbeat-title">Offbeat</span>
+                                <span class="project-meta"><span class="project-desc">Digital wellbeing and AI focus coaching</span><span class="pill">Google Play</span></span>
+                            </summary>
+                            <div class="project-preview-wrap">
+                                <a class="project-preview" href="https://play.google.com/store/apps/details?id=com.castorlabs.offbeat&amp;hl=en" target="_blank" rel="noopener noreferrer" aria-label="Offbeat on Google Play">
+                                    <img src="assets/offbeat_preview.webp" width="560" height="350" alt="Offbeat’s focus coaching dashboard" loading="lazy">
+                                </a>
+                            </div>
+                        </details>
+                        <a class="project-arrow" href="https://play.google.com/store/apps/details?id=com.castorlabs.offbeat&amp;hl=en" target="_blank" rel="noopener noreferrer" aria-label="Offbeat on Google Play"><svg class="project-arrow-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 38l28-28M14 10h24v24"/></svg></a>
+                    </article>
+                    <article class="project-item" id="promptguard" aria-labelledby="promptguard-title">
+                        <details class="project-details" name="portfolio-projects">
+                            <summary class="project-summary">
+                                <span class="project-title" id="promptguard-title">PromptGuard</span>
+                                <span class="project-meta"><span class="project-desc">Prompt injection detection and evaluation</span><span class="pill">Preview</span></span>
+                            </summary>
+                            <div class="project-preview-wrap">
+                                <a class="project-preview" href="assets/promptguard_preview.jpg" aria-label="View full PromptGuard preview">
+                                    <img src="assets/promptguard_wide.webp" width="560" height="350" alt="PromptGuard’s security dashboard" loading="lazy">
+                                </a>
+                            </div>
+                        </details>
+                        <a class="project-arrow" href="assets/promptguard_preview.jpg" aria-label="View full PromptGuard preview"><svg class="project-arrow-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 38l28-28M14 10h24v24"/></svg></a>
+                    </article>
+                    <article class="project-item" id="dynamic-notch" aria-labelledby="dynamic-notch-title">
+                        <details class="project-details" name="portfolio-projects">
+                            <summary class="project-summary">
+                                <span class="project-title" id="dynamic-notch-title">Dynamic Notch</span>
+                                <span class="project-meta"><span class="project-desc">Android camera-cutout overlay for calls, media, and live activities</span><span class="pill">Google Play</span></span>
+                            </summary>
+                            <div class="project-preview-wrap">
+                                <a class="project-preview" href="projects/dynamic-notch.html" aria-label="Case study for Dynamic Notch">
+                                    <img src="assets/dynamic-notch-cover.jpg" width="1200" height="630" alt="Dynamic Notch’s media overlay and event collection" loading="lazy">
+                                    <span class="project-case-tag">Case study <span aria-hidden="true">→</span></span>
+                                </a>
+                            </div>
+                        </details>
+                        <a class="project-arrow" href="https://play.google.com/store/apps/details?id=com.castorlabs.dynamicnotch&amp;hl=en" target="_blank" rel="noopener noreferrer" aria-label="Dynamic Notch on Google Play"><svg class="project-arrow-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 38l28-28M14 10h24v24"/></svg></a>
+                    </article>
+                    <article class="project-item" id="mogzen-studio" aria-labelledby="mogzen-studio-title">
+                        <details class="project-details" name="portfolio-projects">
+                            <summary class="project-summary">
+                                <span class="project-title" id="mogzen-studio-title">Mogzen Studio</span>
+                                <span class="project-meta"><span class="project-desc">Wooden homeware storefront with cash-on-delivery checkout</span><span class="pill">Website</span></span>
+                            </summary>
+                            <div class="project-preview-wrap">
+                                <a class="project-preview" href="projects/mogzen-studio.html" aria-label="Case study for Mogzen Studio">
+                                    <img src="assets/mogzen-home.webp" width="1440" height="880" alt="The Mogzen Studio storefront homepage" loading="lazy">
+                                    <span class="project-case-tag">Case study <span aria-hidden="true">→</span></span>
+                                </a>
+                            </div>
+                        </details>
+                        <a class="project-arrow" href="https://mogzenstudio.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit the Mogzen Studio website"><svg class="project-arrow-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 38l28-28M14 10h24v24"/></svg></a>
+                    </article>
+                </div>
+            </section>
+
+            <nav class="bento-card socials-card" id="socials" tabindex="-1" aria-label="Social profiles">
+                <div class="socials-track">
+                    <a href="https://github.com/hassaannsaeed" target="_blank" rel="noopener noreferrer" class="social-link github"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#github"></use></svg><span>GitHub</span></a>
+                    <a href="https://www.linkedin.com/in/hassaan-saeed-111047350/" target="_blank" rel="noopener noreferrer" class="social-link linkedin"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#linkedin"></use></svg><span>LinkedIn</span></a>
+                    <a href="https://www.instagram.com/____hassaann____/" target="_blank" rel="noopener noreferrer" class="social-link instagram"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#instagram"></use></svg><span>Instagram</span></a>
+                    <a href="mailto:hassaannsaeed@gmail.com" class="social-link email"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#email"></use></svg><span>Email</span></a>
+                </div>
             </nav>
-            <a class="source-link" href="https://github.com/hassaannsaeed/portfolio">Portfolio source <span class="arrow" aria-hidden="true">↗</span></a>
+        </main>
+    </div>
+
+    <dialog class="mobile-drawer" id="mobile-drawer" aria-labelledby="drawer-title">
+        <div class="mobile-drawer-header">
+            <h2 class="mobile-drawer-title" id="drawer-title">Navigation</h2>
+            <form method="dialog">
+                <button class="mobile-close-btn" type="submit" aria-label="Close menu"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#close"></use></svg></button>
+            </form>
         </div>
-    </footer>
+        <nav class="mobile-nav-links" aria-label="Mobile navigation">
+            <a class="mobile-nav-link" href="#about">About</a>
+            <a class="mobile-nav-link" href="#contact-cta">Contact</a>
+            <a class="mobile-nav-link" href="#projects">Projects</a>
+            <a class="mobile-nav-link" href="#socials">Socials</a>
+            <a class="btn-primary" href="assets/Hassaan_Saeed_CV.pdf" download><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#download"></use></svg> Download CV</a>
+        </nav>
+    </dialog>
+
+    <dialog class="contact-modal-card" id="contact-modal" aria-labelledby="contact-title">
+        <form method="dialog">
+            <button class="modal-close-btn" type="submit" aria-label="Close contact"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#close"></use></svg></button>
+        </form>
+        <div class="modal-header">
+            <h2 id="contact-title">Get in touch</h2>
+            <p>Have a freelance project or a role in mind? Reach me directly or open an email draft.</p>
+        </div>
+        <div class="direct-contact-row">
+            <div class="contact-copy-chip">
+                <div class="chip-info">
+                    <span class="chip-label">Email</span>
+                    <a class="chip-value" id="email-address" href="mailto:hassaannsaeed@gmail.com">hassaannsaeed@gmail.com</a>
+                </div>
+                <button class="chip-copy-button" type="button" data-copy-from="email-address" aria-label="Copy email address" hidden><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#copy"></use></svg></button>
+            </div>
+            <div class="contact-copy-chip">
+                <div class="chip-info">
+                    <span class="chip-label">Phone</span>
+                    <a class="chip-value" id="phone-address" href="tel:+923150611166">+92&nbsp;315&nbsp;0611166</a>
+                </div>
+                <button class="chip-copy-button" type="button" data-copy-from="phone-address" aria-label="Copy phone number" hidden><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#copy"></use></svg></button>
+            </div>
+        </div>
+        <p class="copy-status" id="copy-status" role="status"></p>
+        <form id="contact-form">
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="input-name">Name</label>
+                    <input class="glass-input" type="text" id="input-name" name="name" autocomplete="name" required maxlength="100">
+                </div>
+                <div class="form-group">
+                    <label for="input-email">Email</label>
+                    <input class="glass-input" type="email" id="input-email" name="email" autocomplete="email" required maxlength="254">
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="input-message">Message</label>
+                <textarea class="glass-input" id="input-message" name="message" rows="4" required maxlength="1600"></textarea>
+            </div>
+            <button class="btn-primary btn-submit" type="submit"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#send"></use></svg> Open email draft</button>
+        </form>
+    </dialog>
 </body>
 </html>
